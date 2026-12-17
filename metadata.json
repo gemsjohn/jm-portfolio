@@ -1,0 +1,6 @@
+{
+  "name": "Ethan Mercer — Hardware Engineer",
+  "description": "Portfolio of Ethan Mercer, an embedded systems and PCB hardware engineer showcasing custom STM32F4 flight controllers, high-current BLDC electronic speed controllers, and ESP32 telemetry boards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
