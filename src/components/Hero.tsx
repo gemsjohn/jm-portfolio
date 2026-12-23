@@ -30,9 +30,10 @@ export function Hero({ onDownloadResume }: HeroProps) {
 
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl mb-8">
               Physics graduate with five years of regulated QA and validation experience, pivoting into
-              hands-on electronics testing and hardware support. My builds span six STM32F4 flight
-              controller revisions and 1S MOSFET motor drivers designed in KiCad, assembled via SMT and
-              manual soldering, and verified through bench diagnostics and flight testing.
+              hands-on electronics testing and hardware support. My builds include an STM32F4 flight
+              controller, a 1S MOSFET-driven motor controller, and a custom ESP32-S3 micocontroller board 
+              designed in KiCad, assembled via SMT and manual soldering, and verified through bench diagnostics 
+              and/or practical testing.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 mb-10">
